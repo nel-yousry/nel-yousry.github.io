@@ -206,3 +206,18 @@ footer{padding:2rem 0 3rem;color:var(--mut);border-top:1px solid var(--line)}
 .t.f{fill:var(--gold)}.t12{font-size:12px}
 
 .logo{display:inline-flex;align-items:center}.lg{height:56px;width:auto;display:block}.lg-d{display:none}[data-theme=light] .lg-l{display:none}[data-theme=light] .lg-d{display:block}
+/* ---- صفحات فرعية: عني / الخصوصية / تواصل ---- */
+.pg{padding-top:3.2rem}
+.pg h1{font-size:clamp(1.9rem,6vw,2.7rem);margin-bottom:.8rem}
+.doc{max-width:74ch}
+.doc h2{font-size:clamp(1.3rem,4vw,1.7rem);margin:2.6rem 0 .8rem}
+.doc p,.doc li{color:var(--mut);line-height:1.95}
+.doc p{margin-bottom:1rem}
+.doc ul{padding-inline-start:1.2rem;margin:.4rem 0 1.2rem}
+.doc li{margin-bottom:.45rem}
+.doc a{color:var(--gold);text-underline-offset:3px}
+.doc .upd{font-size:.95rem;margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.pg .ct{margin:1.6rem 0 2.4rem}
+footer .w{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.6rem 1.4rem}
+.fnav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.98rem;overflow:visible}
+.fnav a{text-decoration:none}.fnav a:hover,.fnav a:focus-visible{color:var(--gold)}
